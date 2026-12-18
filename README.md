@@ -30,7 +30,7 @@ El sistema está construido sobre **Laravel 11** y sigue una arquitectura MVC cl
 
 ## Instalación y Configuración
 
-Para configurar el proyecto automáticamente, sigue estos pasos:
+Para configurar el proyecto automáticamente, sigue estos pasos (la guía de despliegue en servidor está en [DEPLOYMENT.md](DEPLOYMENT.md)):
 
 1. Clonar el repositorio:
    ```bash
@@ -54,7 +54,7 @@ Para configurar el proyecto automáticamente, sigue estos pasos:
 
    *Este script instalará dependencias (PHP/Node), configurará el `.env`, generará la key, configurará la base de datos y correrá las migraciones.*
 
-3. **Usuarios de Prueba**:
+3. **Usuarios de Prueba** (solo para desarrollo local, no usar en producción; la contraseña de todos es `password`):
    Para poblar la base de datos con usuarios de prueba para cada rol, ejecuta:
    ```bash
    php artisan tinker
